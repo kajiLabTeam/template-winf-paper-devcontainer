@@ -1,3 +1,13 @@
+> [!IMPORTANT]
+> 本リポジトリ（Dev Container 版）よりも，Nix 版の [kajiLabTeam/template-latex-nix](https://github.com/kajiLabTeam/template-latex-nix) を推奨します．
+>
+> **メリット**
+> - 環境構築が早い（10分以上 → Nix さえ入っていれば一瞬）
+> - 立ち上げが早い（Docker の起動などが必要 → 普段通り開くだけ）
+> - メモリの使用量を削減（4.6GiB → ちょっと）
+> - ストレージの使用量を削減（5GB以上+ファイル自体 → ファイル自体のみ）
+> - 卒論なども同じプロジェクトで書ける
+
 # 情報学ワークショップ (WiNF) 論文テンプレートリポジトリ
 情報学ワークショップ (WiNF) の研究論文（A4・2段組・4ページ以内）用 LaTeX テンプレートです．
 GitHub の `Use this template` ボタンを押して複製して使用してください．
